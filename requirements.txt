@@ -1,0 +1,5 @@
+flask
+python-telegram-bot==20.8
+requests
+google-generativeai
+gunicorn
